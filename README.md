@@ -108,6 +108,3 @@ Sample rows:
    `!pip install transformers accelerate sentencepiece language-tool-python nltk python-docx -q`
 3. Run cells top to bottom.
 4. Launch the Gradio app via `demo.launch(share=True)`.
-
-## 12. Collaboration
-Instructor invited as collaborator: `malaikarajpoot523@gmail.com`
