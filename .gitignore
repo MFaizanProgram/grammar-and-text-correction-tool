@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+.ipynb_checkpoints/
+.env
+/content/
+*.log
