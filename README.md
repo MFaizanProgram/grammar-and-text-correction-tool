@@ -53,5 +53,3 @@ The Grammar and Text Correction Tool is a multi-model AI writing assistant built
 - Passwords hashed with PBKDF2-HMAC-SHA256 + random salt.
 - No private text or API keys committed.
 
-## Collaboration
-Instructor invited as collaborator: malaikarajpoot523@gmail.com
